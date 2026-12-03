@@ -1,0 +1,20 @@
+[
+  {
+    "image": "ad01.png",
+    "link": "https://example.com/pino",
+    "valid_from": "2026-01-01",
+    "valid_to": "2026-12-31"
+  },
+  {
+    "image": "ad02.gif",
+    "link": "",
+    "valid_from": "2026-06-01",
+    "valid_to": "2026-12-31"
+  },
+  {
+    "image": "ad01.png",
+    "link": "https://example.com/pino/old",
+    "valid_from": "2020-01-01",
+    "valid_to": "2020-12-31"
+  }
+]
